@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Gameplay clips & extracted storyboard frames
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+uploads/
+frames/
+tmp/
+temp/
+
+# IDEs & OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
